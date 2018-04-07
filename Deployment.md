@@ -2,9 +2,26 @@
 
 ## Step 1: Create a Digital Ocean droplet
 
+TBD (quite easy actually)
+
 ## Step 2: Clone the repo and create deploy user
 
-### Create a key and associated with GitHub
+Log inside the new server, you will find the required data inside a mail Digital Ocean sent you when the machine was created.
+
+```
+ssh root@<serverIP>
+```
+
+Now we will create a deployment user.
+
+```
+useradd -s /bin/bash -m -d /home/deploy -c “deploy” deploy
+passwd deploy
+# if needed
+usermod -aG sudo deploy
+```
+
+### Create a key associated with GitHub
 
 To be able to download the code from the server, it is needed a keyfile.
 
