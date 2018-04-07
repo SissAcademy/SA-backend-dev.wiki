@@ -18,11 +18,16 @@ cat .ssh/id_rsa.pub | ssh deploy@<serverIP> 'cat >> .ssh/authorized_keys'
 
 Now we can access the server with deploy user without using the password, only having the key.
 
-## Travis
+## Step 4: Deploy using Travis
+
+### Travis
 
 To install Travis CLI.
 
 ```
 sudo apt install ruby ruby-dev gcc libffi-dev make
 sudo gem install travis
+
+travis login
+travis encrypt-file deploy-key --add
 ```
