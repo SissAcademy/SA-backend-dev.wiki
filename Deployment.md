@@ -21,6 +21,12 @@ passwd deploy
 usermod -aG sudo deploy
 ```
 
+Logout and login with the new user.
+
+```
+ssh deploy@<serverIP>
+```
+
 ### Create a key associated with GitHub
 
 To be able to download the code from the server, it is needed a keyfile.
@@ -31,6 +37,17 @@ cat ~/.ssh/id_rsa.pub
 ``` 
 
 Copy the output of the last command as the input for a new Deployment Key in GitHub.
+
+Now we are able to clone the repository in the server to launch it.
+
+```
+git clone git@github.com:SissAcademy/SA-backend-dev.git
+cd SA-backend-dev
+npm install
+npm start
+```
+
+Now the server should be running and accessible from Internet, yay!!!
 
 ## Step 3: Create the deploy keys
 
