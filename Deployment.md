@@ -76,6 +76,6 @@ rm -f deploy_rsa deploy_rsa.pub
 git add deploy_rsa.enc .travis.yml
 ```
 
-**Do not assign password to the key**.
+**Do not add password to the key**.
 
 Now we can access the server with deploy user without using the password, only having the key. And Travis has an encrypted version of the key so it can access to the deploy server too.
