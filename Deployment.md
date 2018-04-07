@@ -4,6 +4,17 @@
 
 ## Step 2: Clone the repo and create deploy user
 
+### Create a key and associated with GitHub
+
+To be able to download the code from the server, it is needed a keyfile.
+
+```
+ssh-keygen -t rsa
+cat ~/.ssh/id_rsa.pub
+``` 
+
+Copy the output of the last command as the input for a new Deployment Key in GitHub.
+
 ## Step 3: Create the deploy keys
 
 In your local machine, do:
