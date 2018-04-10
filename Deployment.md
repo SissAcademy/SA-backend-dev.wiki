@@ -58,7 +58,7 @@ sudo apt install ruby ruby-dev gcc libffi-dev make
 sudo gem install travis
 
 travis login
-travis encrypt-file deploy-key --add
+# travis encrypt-file deploy-key --add
 ```
 
 In your local machine, at the repository (the code of the project) root folder, do:
